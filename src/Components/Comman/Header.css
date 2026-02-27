@@ -1,0 +1,7 @@
+.figurehide:hover .divinside {
+    display: block;
+}
+
+.divinside {
+    display: none;
+}

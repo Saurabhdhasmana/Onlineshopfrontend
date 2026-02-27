@@ -1,0 +1,7 @@
+.divshow {
+    display: none;
+}
+
+.divhide:hover .divshow{
+    display: block;
+}
